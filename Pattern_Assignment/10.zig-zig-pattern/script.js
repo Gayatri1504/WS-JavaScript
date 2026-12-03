@@ -1,6 +1,6 @@
 function printZigZag(n) {
-    let period = 2 * (n - 1);     
-    let totalCols = period * 2;    
+    let period = 2 * (n - 1);      
+    let totalCols = period * 2;   
 
     for (let i = 0; i < n; i++) {
         let line = "";
@@ -14,5 +14,4 @@ function printZigZag(n) {
         console.log(line);
     }
 }
-
 printZigZag(5);
